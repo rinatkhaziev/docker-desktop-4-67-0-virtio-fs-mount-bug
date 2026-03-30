@@ -1,0 +1,6 @@
+# Generated runtime data
+artifacts/*
+!artifacts/.gitkeep
+
+fixture/*
+!fixture/.gitkeep
